@@ -1,16 +1,16 @@
 {
  "version": 1,
- "generated": "2026-11-27T13:57:41Z",
+ "generated": "2026-12-01T22:47:39Z",
  "apps": [
   {
    "id": "spotube",
    "repo": "KRTirtho/spotube",
-   "version": "v6.0.0",
-   "url": "https://github.com/team-spotube/spotube/releases/download/v6.0.0/Spotube-android-all-arch.apk",
-   "size": 76622081,
+   "version": "v6.1.0",
+   "url": "https://github.com/team-spotube/spotube/releases/download/v6.1.0/Spotube-android-all-arch.apk",
+   "size": 83392549,
    "asset": "Spotube-android-all-arch.apk",
-   "published_at": "2026-11-10T03:40:12Z",
-   "notes": "Spotube V6 is here 🎉🚀\n🔥Highlights\n• Migration from Flutter to Compose Multiplatform, learn why we did it\n• UI redesign, introducing Millennium UI. 2000s look and feel with 2026's modernity\n• Jam sessions, play music with friends and family in sync. Runs on a new dedicated room server, with host-only controls and device bans to keep rooms safe\n• Full Android Auto integration. Browse, Library, Search all are there now, not just queue\n• iOS now plays audio through VLC, so every streaming format works, and keeps playing in the background\n• Migration from hetu_script to Kotlin for plugin development. Powered by Zipline by Cashapp\n• More extensibility, plugin support for Lyrics provider and Scrobbling providers\n• Redesigned plugin manager. Plugin login pages can only reach cookies and scripts of the domains they declare\n• Native Android APK, with reduced apk size, performance improvements and more native android integrations.\n• Relicensed from BSD-4-Clause to AGPL-3.0-or-later for a more Open Source friendly licensing. And for preventing distribution of closed source and maliciously modified Spotube.\n💫 Features\n• Migration to Compose Multiplatform\n• Add ChipTab component and refactor SearchScreen to use it\n• Add AutocompleteTextField component and integrate it into SearchScreen\n• Enhance AutocompleteTextField with focus management and dropdown behavior\n• Enhance AppSidebar with improved button interactions and visual feedback\n• Implement endless playback recommendations in…"
+   "published_at": "2026-12-01T08:58:44Z",
+   "notes": "🎉 Spotube 6.1.0 is here!\nFeatures\n• homebrew: Add Homebrew support for Spotube with Apple silicon DMG\n• publishing: Enhance packaging version handling for releases and improve tag management\n• macos: Add Intel mac DMG build\n• player: Add copy button for the matched track URL in track details\n• shortcuts: Add in-app keyboard shortcuts\n• theming: Installable JSON theme packages with fonts, icons and full brush control\n• theming: Add the built-in Modern theme and warn about unknown theme properties\n• theming: Flat Modern hover/dock/dropdown/dialog, Lucide icons, global interaction style\n• settings: Themes are their own page on compact screens\n• theming: Theme parameters, user-adjustable settings a theme offers\n• themes: Millennium is one theme with an accent choice\n• theming: Themes can paint an app-wide background\n• theming: Icon packs restyle every icon\n• theming: Semver theme schema, JSON Schema and a GitHub topic link\n• themes: Icon packs from PNGs (schema 1.1.0), so any icon library works\n• themes: Discover themes on GitHub, update checks; Appearance page on compact screens\n• themes: Cleaner Appearance page\n• themes: Check the selected theme for updates automatically; bigger install button\n• themes: Theme the app's own components (schema 1.3.0)\n• theme-discovery: Implement GitHub rate limiting handling and add tests\n• library: Local playlists, albums and artists for on-device tracks\n• plugin: Expose NewPipe host API\n• library: Add local music file explorer\n• theme:…"
   },
   {
    "id": "simpmusic",
