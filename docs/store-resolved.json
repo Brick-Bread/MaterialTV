@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-01T22:47:39Z",
+ "generated": "2026-12-04T05:19:35Z",
  "apps": [
   {
    "id": "spotube",
@@ -25,12 +25,12 @@
   {
    "id": "metrolist",
    "repo": "mostafaalagamy/Metrolist",
-   "version": "v14.0.1",
-   "url": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.0.1/Metrolist.apk",
-   "size": 15088349,
+   "version": "v14.1.0",
+   "url": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.1.0/Metrolist.apk",
+   "size": 15665182,
    "asset": "Metrolist.apk",
-   "published_at": "2026-11-19T01:04:09Z",
-   "notes": "Fixes after 14.0.0\nMetrolist 14.0.1 fixes upgrades from 13.x, playback and desktop stability, and brings back several 13.x features.\nHighlights\n• Restored gapless playback on Android (@nyxiereal)\n• Recovered likes, saved albums, lyrics, downloads and cached audio lost when upgrading from 13.x (@nyxiereal)\n• Added iOS 15 support (@nyxiereal)\n• Added an IzzyOnDroid build without Sentry or the in-app updater (@nyxiereal)\n• Added opt-in nightly updates (@nyxiereal)\nNew features\n• Added 1440p music-video quality (@nyxiereal)\n• Added episode search on podcast pages (@nyxiereal)\n• Added 150%, 175% and 200% display density presets (@mayuur-naik)\n• Added system tray minimize settings on desktop (@l6t9)\n• Desktop shows the current song in the window title (@nyxiereal)\n• Improved lyrics romanization with on-device language detection (@nyxiereal)\n• Added an option to hide the original script when romanization is shown (@ibratabian17)\n• Restored adding songs to the library and sorting by listening time or download date (@nyxiereal)\n• Saving an album or playlist no longer downloads it unless you turn that on, as in 13.x (@nyxiereal)\n• Unavailable songs are greyed out (@nyxiereal)\n• Added a Homebrew tap for macOS and Linux, and macOS support in the Nix flake (@nyxiereal @BierDav)\nFixes\n• Fixed shuffle, Repeat All and radio from Speed Dial (@kairosci @nyxiereal)\n• Fixed Android playback stalling with audio offload or when audio focus is denied (@kairosci @nyxiereal)\n• Fixed playlist…"
+   "published_at": "2026-12-03T23:46:21Z",
+   "notes": "Metrolist Wrapped is here\nShare your Wrapped recaps on Discord or r/metrolist.\nHighlights\n• Metrolist Wrapped recaps your year with shareable cards (@nyxiereal @toohiggh @mostafaalagamy)\n• Desktop apps launch much faster, use less CPU and memory and gain portable mode (@nyxiereal)\n• Better layouts across screens, album-colored default themes and redesigned Android widgets (@nyxiereal @l6t9)\n• iOS gets music videos, animated covers, a widget, Siri recognition and backup import (@kairosci @nyxiereal)\nNew features\n• Scheduled backups and Last.fm plays in Statistics (@kairosci @nyxiereal)\n• Word-by-word lyrics, Kilo AI translation and desktop miniplayer lyrics (@nyxiereal @alfa-reza @hilmoo)\n• Auto-resume on launch, full-song caching and root or Shizuku updates (@ImMALWARE @M3RT1N99 @nyxiereal)\n• Playlist song suggestions, story share cards and updated app icons (@alfa-reza @kairosci @nyxiereal)\nFixes\n• Sped up Android startup and repaired YouTube sync (@nyxiereal @mostafaalagamy @Nerzouille @sahuadarsh0)\n• Fixed Android audio, equalizer, Bluetooth and watch controls (@nyxiereal @rylydou @adrielGGmotion)\n• Resolved Linux, macOS, download, casting, Listen Together and iOS bugs (@nyxiereal @mayuur-naik @hehbveh @kairosci @adrielGGmotion)\n\nNew contributors: @rylydou (#5113), @Revilo0509 (#5050), @ibrahim-iqbal (#5043), @alfa-reza (#4869), @noelpatata (#4813), @isyanpcr (#4923), @sahuadarsh0 (#5297), @M3RT1N99 (#5179), @Maseeek (#5197), @Ziyadisalive (#5334), @BadCmdName (#5363),…"
   },
   {
    "id": "radiodroid",
@@ -99,11 +99,11 @@
   {
    "id": "tailscale",
    "repo": "tailscale/tailscale-android",
-   "version": "1.104.7-tfb3b9b296-g226f029a3",
-   "url": "https://github.com/tailscale/tailscale-android/releases/download/1.104.7-tfb3b9b296-g226f029a3/tailscale-android-universal-1.104.7.apk",
-   "size": 105727207,
-   "asset": "tailscale-android-universal-1.104.7.apk",
-   "published_at": "2026-11-17T17:51:52Z",
+   "version": "1.106.3-tcd47bbd27-gec244c7a1",
+   "url": "https://github.com/tailscale/tailscale-android/releases/download/1.106.3-tcd47bbd27-gec244c7a1/tailscale-android-universal-1.106.3.apk",
+   "size": 107854417,
+   "asset": "tailscale-android-universal-1.106.3.apk",
+   "published_at": "2026-12-03T15:58:09Z",
    "notes": "Please refer to the changelog available at https://tailscale.com/changelog"
   }
  ]
