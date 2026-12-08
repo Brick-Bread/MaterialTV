@@ -1,16 +1,16 @@
 {
  "version": 1,
- "generated": "2026-12-04T05:19:35Z",
+ "generated": "2026-12-08T15:38:27Z",
  "apps": [
   {
    "id": "spotube",
    "repo": "KRTirtho/spotube",
-   "version": "v6.1.0",
-   "url": "https://github.com/team-spotube/spotube/releases/download/v6.1.0/Spotube-android-all-arch.apk",
-   "size": 83392549,
+   "version": "v6.2.0",
+   "url": "https://github.com/team-spotube/spotube/releases/download/v6.2.0/Spotube-android-all-arch.apk",
+   "size": 94834905,
    "asset": "Spotube-android-all-arch.apk",
-   "published_at": "2026-12-01T08:58:44Z",
-   "notes": "🎉 Spotube 6.1.0 is here!\nFeatures\n• homebrew: Add Homebrew support for Spotube with Apple silicon DMG\n• publishing: Enhance packaging version handling for releases and improve tag management\n• macos: Add Intel mac DMG build\n• player: Add copy button for the matched track URL in track details\n• shortcuts: Add in-app keyboard shortcuts\n• theming: Installable JSON theme packages with fonts, icons and full brush control\n• theming: Add the built-in Modern theme and warn about unknown theme properties\n• theming: Flat Modern hover/dock/dropdown/dialog, Lucide icons, global interaction style\n• settings: Themes are their own page on compact screens\n• theming: Theme parameters, user-adjustable settings a theme offers\n• themes: Millennium is one theme with an accent choice\n• theming: Themes can paint an app-wide background\n• theming: Icon packs restyle every icon\n• theming: Semver theme schema, JSON Schema and a GitHub topic link\n• themes: Icon packs from PNGs (schema 1.1.0), so any icon library works\n• themes: Discover themes on GitHub, update checks; Appearance page on compact screens\n• themes: Cleaner Appearance page\n• themes: Check the selected theme for updates automatically; bigger install button\n• themes: Theme the app's own components (schema 1.3.0)\n• theme-discovery: Implement GitHub rate limiting handling and add tests\n• library: Local playlists, albums and artists for on-device tracks\n• plugin: Expose NewPipe host API\n• library: Add local music file explorer\n• theme:…"
+   "published_at": "2026-12-08T03:28:41Z",
+   "notes": "Spotube 6.2.0 is out 🎧\nHighlights\n\n🎚 Crossfade: blend tracks into each other (2–12 s). Off by default, under Settings › Playback.\n⚡ Smart transitions: skips silence between tracks, follows a track's own fade-out and plays albums without gaps. On by default.\n🔊 Loudness normalization: Quiet, Normal or Loud, so tracks play at a similar volume. Off by default.\n🎛 10-band equalizer with presets, the same on every platform\n🔈 Audio output picker: choose where the sound goes, with a separate EQ curve per output\n📤 Playlist import/export: M3U8, JSPF and CSV\n🔌 Plugins: a guided first-run tutorial, plus a WebSocket API for plugin developers\nFeatures\n• Context menus, queue actions, alternative track search, scroll/sheet/download fixes\n• playlist: Single & bulk playlist import/export (M3U8, JSPF, CSV) (#3288)\n• player: 10-band equalizer on all platforms (#3289)\n• player: Crossfade between tracks on all platforms (#3291)\n• player: Smart transitions, loudness normalization and audio output switching (#3295)\n• github: Add support for fetching custom social preview images from GitHub repositories\n• audio: Add support for accessing current audio route in iOS\n• welcome: Add Appearance tab to onboarding\n• plugin: Add first-run guided plugin tutorial and unify install dialog\n• plugin: Add WebSocketAPI and Spotr WebSocket client (#3300)\n• normalization: Enhance loudness normalization with smooth gain ramping and improved fallback logic\n• flatpak: Update release asset fetching to use GitHub API…"
   },
   {
    "id": "simpmusic",
@@ -55,12 +55,12 @@
   {
    "id": "jellyfin",
    "repo": "jellyfin/jellyfin-androidtv",
-   "version": "v0.20.1",
-   "url": "https://github.com/jellyfin/jellyfin-androidtv/releases/download/v0.20.1/jellyfin-androidtv-v0.20.1-release.apk",
-   "size": 29957341,
-   "asset": "jellyfin-androidtv-v0.20.1-release.apk",
-   "published_at": "2026-11-26T20:28:01Z",
-   "notes": "If you appreciate my work, you can show your support with a donation through Buy Me a Coffee or GitHub sponsors. Your support helps me continue improving and growing the app. Thank you!\n💥 Crash fixes\n• Fix focus change crash when BrowseGridFragment is empty #5964, by @nielsvanvelzen\n• Use lifecycle aware asynchronous navigation for user views #5971, by @nielsvanvelzen\n• Fix display preferences for non\\-userview folders #6003, by @nielsvanvelzen\n• Fix arguments not being assigned to fresh fragments in DestinationFragmentView #6013, by @nielsvanvelzen\n🔧 Bugfixes\n• Fix background missing when exiting video player to item details #6004, by @nielsvanvelzen\n• Fallback to primary parent image for user views #6005, by @nielsvanvelzen\n• Fix PlaybackController ignoring server preferred subtitle track #6006, by @nielsvanvelzen\n• Fix rapid focus handling in BrowseGridFragment #6007, by @nielsvanvelzen\n• Fix race condition causing no fragment to load in AppNavigationHost #6016, by @nielsvanvelzen\n🏗️ Enhancements\n• Rewrite ImageProvider to not load images on main thread #5972, by @nielsvanvelzen\n• Add CHANNEL\\_FOLDER\\_ITEM to showCardInfoOverlay #5980, by @milkmansson\n• Add support for alternative Vimu Player package ID #6001, by @ArmandVanShader\n• Send playback stop events for queue advance #6008, by @nielsvanvelzen\n• Check for local AC3\\, EAC3\\, DTS and TrueHD decoders #6014, by @nielsvanvelzen\n📈 Dependency updates\n• actions/setup\\-java action → v6\\.3\\.0 (#5957)\n• android\\.gradle…"
+   "version": "v0.20.2",
+   "url": "https://github.com/jellyfin/jellyfin-androidtv/releases/download/v0.20.2/jellyfin-androidtv-v0.20.2-release.apk",
+   "size": 29957352,
+   "asset": "jellyfin-androidtv-v0.20.2-release.apk",
+   "published_at": "2026-12-07T16:17:05Z",
+   "notes": "If you appreciate my work, you can show your support with a donation through Buy Me a Coffee or GitHub sponsors. Your support helps me continue improving and growing the app. Thank you!\n💥 Crash fixes\n• Fix IndexOutOfBoundsException in StreamInfo\\.getSubtitleDeliveryMethod #6019, by @AnthonySchneider2000\n• Request item fields for remote PlayNow #6024, by @loafecho\n• Fix crash when playing remotely with a remembered audio language #6025, by @digitalhurricane\\-io\n• Fix remote play during playback closing the new player and crashing #6026, by @digitalhurricane\\-io\n• Fix various Live TV related crashes #6052, by @nielsvanvelzen\n• Fix playback not always stopped properly in PlaybackController #6053, by @nielsvanvelzen\n🔧 Bugfixes\n• Forward media keys from the in\\-app screensaver to the activity #5986, by @HaraldNordgren\n🏗️ Enhancements\n• Prefer hardware decoder limits when calculating device profile resolution #5956, by @shark300\n• Use blue accent for checkbox and radio checkmarks #5996, by @chesh\\-ire\n• Match fractional video frame rates to compatible display modes #6022, by @TimoYoung\n• Disable fMP4 by default #6037, by @nielsvanvelzen\n• Fully animate Checkbox and RadioButton composables #6042, by @nielsvanvelzen\n• Add support for Just Player #6047, by @acer\\-xhy\nContributors\n• @nielsvanvelzen\n• @digitalhurricane\\-io\n• @shark300\n• @HaraldNordgren\n• @chesh\\-ire\n• @AnthonySchneider2000\n• @TimoYoung\n• @loafecho\n• @acer\\-xhy"
   },
   {
    "id": "kodi",
@@ -99,11 +99,11 @@
   {
    "id": "tailscale",
    "repo": "tailscale/tailscale-android",
-   "version": "1.106.3-tcd47bbd27-gec244c7a1",
-   "url": "https://github.com/tailscale/tailscale-android/releases/download/1.106.3-tcd47bbd27-gec244c7a1/tailscale-android-universal-1.106.3.apk",
-   "size": 107854417,
-   "asset": "tailscale-android-universal-1.106.3.apk",
-   "published_at": "2026-12-03T15:58:09Z",
+   "version": "1.106.4-t88274021a-g546ee14c9",
+   "url": "https://github.com/tailscale/tailscale-android/releases/download/1.106.4-t88274021a-g546ee14c9/tailscale-android-universal-1.106.4.apk",
+   "size": 107907665,
+   "asset": "tailscale-android-universal-1.106.4.apk",
+   "published_at": "2026-12-07T16:07:43Z",
    "notes": "Please refer to the changelog available at https://tailscale.com/changelog"
   }
  ]
