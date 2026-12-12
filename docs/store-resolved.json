@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-08T15:38:27Z",
+ "generated": "2026-12-12T19:46:03Z",
  "apps": [
   {
    "id": "spotube",
@@ -15,12 +15,12 @@
   {
    "id": "simpmusic",
    "repo": "maxrave-dev/SimpMusic",
-   "version": "v2.7.0",
-   "url": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.7.0/SimpMusic-foss-armeabi-v7a-release.apk",
-   "size": 29113948,
+   "version": "v2.8.0",
+   "url": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.8.0/SimpMusic-foss-armeabi-v7a-release.apk",
+   "size": 29711964,
    "asset": "SimpMusic-foss-armeabi-v7a-release.apk",
-   "published_at": "2026-11-27T11:10:53Z",
-   "notes": "Full changlogs here: https://www.simpmusic.org/blogs/new-update-simpmusic-v270\nRead user-guide: https://www.simpmusic.org/docs\nNew\n• Radio builder: Create → Radio lets you pick artists, songs and genres, then tune artist variety, music discovery and filters, and Done starts one radio made from all of them. Signed in, the artists come from your own YouTube Music taste, and a radio you like can be saved with the heart. (#2664)\n• Replay Mix: a card in Your library plays the songs you played most this week, then this month. It updates once a day and keeps going as a radio when it runs out. (#2664)\n• Delete lyrics: while lyrics are on screen, the song menu offers Delete lyrics. They leave this device and the same copy is not shown again for that song. SimpMusic lyrics are also taken off the server if you contributed them, and voted down if you did not. (#2959)\n• Animated lyrics background: two switches under Settings → Interface → Lyrics style give lyrics pages a slowly moving background made from the artwork, which can also pulse with the song's bass. On Android 12 and later, and on Desktop. (#2962)\n• Search in Settings: a search field at the top of Settings shows only the settings that match what you type. (#2960)\n• More AI providers: Settings → AI now lists OpenRouter, Groq, DeepSeek, Mistral AI, xAI, Together AI, Fireworks AI, Cerebras and Anthropic, and you pick the model from a searchable list of the provider's own models. (#2942)\n• Choose the app icon (Android): Settings…"
+   "published_at": "2026-12-12T10:26:05Z",
+   "notes": "Full changelogs here: https://www.simpmusic.org/blogs/new-update-simpmusic-v280\nRead user-guide: https://www.simpmusic.org/docs\nNew\n• SimpMusic on iPhone: the first iOS app, for iOS 16 and newer. Download SimpMusic-*-unsigned.ipa below, then sign and install it with an IPA signer such as Feather or ESign, using your own certificate. It plays with crossfade and AutoMix, casts to Google Cast devices, syncs your library and sign-ins with the Android and Desktop apps, and keeps its backups in a SimpMusic folder in the Files app. (#2939, #2901, #3042)\n• ListenBrainz: scrobble what you play to your ListenBrainz profile, in every build. Paste the user token from listenbrainz.org/settings into Settings → ListenBrainz. (#2129)\n• Android Auto voice requests: asking the car's assistant to play a song or a playlist now works. It plays your playlist with that name (Favorites, Downloaded or a local playlist), otherwise the song's radio. (#1509, #1347)\n• Import playlists from Spotify and Apple Music: turn a Spotify or Apple Music link into a file with the playlist converter, then use Import playlists in Settings. SimpMusic finds each song on YouTube Music and tells you how many it could not find.\n• Free lyrics translation: pick Kilo in Settings → AI to translate lyrics with no API key.\n• Listening calendar and milestones: Analytics shows your year as a calendar shaded by how much you listened each day, and the milestones you passed for minutes, songs and artists.\n• Skip AI-generated…"
   },
   {
    "id": "metrolist",
@@ -89,12 +89,12 @@
   {
    "id": "localsend",
    "repo": "localsend/localsend",
-   "version": "v1.19.0",
-   "url": "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-android-arm32v7.apk",
-   "size": 39516499,
-   "asset": "LocalSend-1.19.0-android-arm32v7.apk",
-   "published_at": "2026-11-24T15:18:46Z",
-   "notes": "This release also added the rpm package for the first time (e.g. for Fedora users).\nPlease note a breaking change in the CLI when sending files.\n• feat: make sending checksums opt-in (@Tienisto)\n• feat: format timestamps using system date and time settings (@ShlomoCode)\n• feat: add keyboard shortcuts to accept or decline incoming transfers (@Tienisto)\n• feat: restore hashtag codes for connecting to devices (@Tienisto)\n• feat: show an HTTPS badge in the device list tile when encryption is enabled (@Tienisto)\n• feat: show inbound/outbound reachability per device to help diagnose firewall issues (@Tienisto)\n• feat: add a copy button to the log screens (@ShlomoCode)\n• feat: add a Cancel button to the device name dialog (@ShlomoCode)\n• feat: group the changelog by release and type, and show what's new after an update (@ShlomoCode)\n• feat(cli): send text using --text, including input from stdin (@Tienisto)\n• feat(cli)!: replace --file with the send command for sending files and directories (@otanim)\n• feat(cli): add builds for Alpine Linux (@julianxhokaxhiu)\n• feat(desktop): add an option to keep the LocalSend window above other windows (@ShlomoCode)\n• feat(macos): use native window restoration to keep partially off-screen windows near their saved position (@ShlomoCode)\n• feat(linux): support delta updates for the AppImage (@ShlomoCode)\n• feat(linux): add x86_64 rpm package to release workflow (@basil)\n• feat(linux): add software rendering toggle with automatic fallback after a…"
+   "version": "v1.19.1",
+   "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm32v7.apk",
+   "size": 39654267,
+   "asset": "LocalSend-1.19.1-android-arm32v7.apk",
+   "published_at": "2026-12-12T13:22:09Z",
+   "notes": "Contains crucial bug fixes and QoL changes for Android TV.\n• feat: show a banner in the receive tab instead of a popup for what's new after an update (@Tienisto)\n• feat(android): draw a focus ring around the focused control on TV (@Tienisto)\n• security: verify the saved fingerprint when sending to a favorite device (@Tienisto)\n• security: limit the size of JSON request bodies to prevent memory exhaustion (@Tienisto)\n• perf: stop the rotating logo animation when idle, covered or in background (@juanjomurillo12)\n• fix: show loading indicator while importing a large file selection from \"Send to\" or launch arguments (@zhangkom)\n• fix: keep multicast discovery working on old kernels without SO_REUSEPORT (@k6G52m4Dz75W)\n• fix: remove dead Ko-fi donate button (@Bittu-the-coder)\n• fix(cli): remove the file of an upload that did not complete (@imeerkhurram)\n• fix(android): navigation fixes for TV (@Tienisto)\n• fix(linux): drag and drop from Dolphin and other portal-based file managers adds no files (@mehmetbahadirgungor)\n\nFull Changelog\n\nWindows binaries are signed according to the Code signing policy."
   },
   {
    "id": "tailscale",
