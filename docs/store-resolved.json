@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-12T19:46:03Z",
+ "generated": "2026-12-13T19:12:45Z",
  "apps": [
   {
    "id": "spotube",
@@ -94,7 +94,7 @@
    "size": 39654267,
    "asset": "LocalSend-1.19.1-android-arm32v7.apk",
    "published_at": "2026-12-12T13:22:09Z",
-   "notes": "Contains crucial bug fixes and QoL changes for Android TV.\n• feat: show a banner in the receive tab instead of a popup for what's new after an update (@Tienisto)\n• feat(android): draw a focus ring around the focused control on TV (@Tienisto)\n• security: verify the saved fingerprint when sending to a favorite device (@Tienisto)\n• security: limit the size of JSON request bodies to prevent memory exhaustion (@Tienisto)\n• perf: stop the rotating logo animation when idle, covered or in background (@juanjomurillo12)\n• fix: show loading indicator while importing a large file selection from \"Send to\" or launch arguments (@zhangkom)\n• fix: keep multicast discovery working on old kernels without SO_REUSEPORT (@k6G52m4Dz75W)\n• fix: remove dead Ko-fi donate button (@Bittu-the-coder)\n• fix(cli): remove the file of an upload that did not complete (@imeerkhurram)\n• fix(android): navigation fixes for TV (@Tienisto)\n• fix(linux): drag and drop from Dolphin and other portal-based file managers adds no files (@mehmetbahadirgungor)\n\nFull Changelog\n\nWindows binaries are signed according to the Code signing policy."
+   "notes": "Contains crucial bug fixes and QoL changes for Android TV.\n• feat: show a banner in the receive tab instead of a popup for what's new after an update (@Tienisto)\n• feat(android): draw a focus ring around the focused control on TV (@Tienisto)\n• security: verify the saved fingerprint when sending to a favorite device (@Tienisto)\n• security: limit the size of JSON request bodies to prevent memory exhaustion (@Tienisto)\n• perf: stop the rotating logo animation when idle, covered or in background (@juanjomurillo12)\n• fix: show loading indicator while importing a large file selection from \"Send to\" or launch arguments (@zhangkom)\n• fix: keep multicast discovery working on old kernels without SO_REUSEPORT (@k6G52m4Dz75W)\n• fix: remove dead Ko-fi donate button (@Bittu-the-coder)\n• fix(cli): remove the file of an upload that did not complete (@imeerkhurram)\n• fix(android): navigation fixes for TV (@Tienisto)\n• fix(linux): drag and drop from Dolphin and other portal-based file managers adds no files (@mehmetbahadirgungor)\n\nFull Changelog"
   },
   {
    "id": "tailscale",
