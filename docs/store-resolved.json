@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-13T19:12:45Z",
+ "generated": "2026-12-14T21:04:30Z",
  "apps": [
   {
    "id": "spotube",
@@ -45,12 +45,12 @@
   {
    "id": "smarttube",
    "repo": "yuliskov/SmartTube",
-   "version": "32.80s",
-   "url": "https://github.com/yuliskov/SmartTube/releases/download/32.80s/SmartTube_stable_32.80_armeabi-v7a.apk",
-   "size": 25569109,
-   "asset": "SmartTube_stable_32.80_armeabi-v7a.apk",
-   "published_at": "2026-11-19T13:56:02Z",
-   "notes": "• Fix code generation for casting from phone by @kamikaze4441\n• Added option to quickly skip chapters to Settings/General/Mapping/Next chapter with UP button\n• Minor playback fixes\n\nDownloader code: 28544 |  F-Droid | Translation\n\n🛡️ VirusTotal Analysis"
+   "version": "32.97s",
+   "url": "https://github.com/yuliskov/SmartTube/releases/download/32.97s/SmartTube_stable_32.97_armeabi-v7a.apk",
+   "size": 25680390,
+   "asset": "SmartTube_stable_32.97_armeabi-v7a.apk",
+   "published_at": "2026-12-14T14:47:08Z",
+   "notes": "• Improved video start-up time\n• Playback error fixes\n• Misc fixes\n\nThanks:\n• @edgan: developer of Electric Eel\n• @pixkk\n\nDownloader code: 28544 |  F-Droid | Translation\n\n🛡️ VirusTotal Analysis"
   },
   {
    "id": "jellyfin",
@@ -99,11 +99,11 @@
   {
    "id": "tailscale",
    "repo": "tailscale/tailscale-android",
-   "version": "1.106.4-t88274021a-g546ee14c9",
-   "url": "https://github.com/tailscale/tailscale-android/releases/download/1.106.4-t88274021a-g546ee14c9/tailscale-android-universal-1.106.4.apk",
-   "size": 107907665,
-   "asset": "tailscale-android-universal-1.106.4.apk",
-   "published_at": "2026-12-07T16:07:43Z",
+   "version": "1.106.5-t051131ddb-ga2299de8f",
+   "url": "https://github.com/tailscale/tailscale-android/releases/download/1.106.5-t051131ddb-ga2299de8f/tailscale-android-universal-1.106.5.apk",
+   "size": 107952721,
+   "asset": "tailscale-android-universal-1.106.5.apk",
+   "published_at": "2026-12-14T15:36:15Z",
    "notes": "Please refer to the changelog available at https://tailscale.com/changelog"
   }
  ]
