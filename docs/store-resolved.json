@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-14T21:04:30Z",
+ "generated": "2026-12-18T10:37:55Z",
  "apps": [
   {
    "id": "spotube",
@@ -25,12 +25,12 @@
   {
    "id": "metrolist",
    "repo": "mostafaalagamy/Metrolist",
-   "version": "v14.1.0",
-   "url": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.1.0/Metrolist.apk",
-   "size": 15665182,
+   "version": "v14.2.0",
+   "url": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.2.0/Metrolist.apk",
+   "size": 18480785,
    "asset": "Metrolist.apk",
-   "published_at": "2026-12-03T23:46:21Z",
-   "notes": "Metrolist Wrapped is here\nShare your Wrapped recaps on Discord or r/metrolist.\nHighlights\n• Metrolist Wrapped recaps your year with shareable cards (@nyxiereal @toohiggh @mostafaalagamy)\n• Desktop apps launch much faster, use less CPU and memory and gain portable mode (@nyxiereal)\n• Better layouts across screens, album-colored default themes and redesigned Android widgets (@nyxiereal @l6t9)\n• iOS gets music videos, animated covers, a widget, Siri recognition and backup import (@kairosci @nyxiereal)\nNew features\n• Scheduled backups and Last.fm plays in Statistics (@kairosci @nyxiereal)\n• Word-by-word lyrics, Kilo AI translation and desktop miniplayer lyrics (@nyxiereal @alfa-reza @hilmoo)\n• Auto-resume on launch, full-song caching and root or Shizuku updates (@ImMALWARE @M3RT1N99 @nyxiereal)\n• Playlist song suggestions, story share cards and updated app icons (@alfa-reza @kairosci @nyxiereal)\nFixes\n• Sped up Android startup and repaired YouTube sync (@nyxiereal @mostafaalagamy @Nerzouille @sahuadarsh0)\n• Fixed Android audio, equalizer, Bluetooth and watch controls (@nyxiereal @rylydou @adrielGGmotion)\n• Resolved Linux, macOS, download, casting, Listen Together and iOS bugs (@nyxiereal @mayuur-naik @hehbveh @kairosci @adrielGGmotion)\n\nNew contributors: @rylydou (#5113), @Revilo0509 (#5050), @ibrahim-iqbal (#5043), @alfa-reza (#4869), @noelpatata (#4813), @isyanpcr (#4923), @sahuadarsh0 (#5297), @M3RT1N99 (#5179), @Maseeek (#5197), @Ziyadisalive (#5334), @BadCmdName (#5363),…"
+   "published_at": "2026-12-18T02:03:20Z",
+   "notes": "Android Auto, rebuilt\nSearch, a queue and openable pinned playlists in the car. Playback also starts faster and uses less battery.\nHighlights\n• Android Auto search, queue and new car screens (@nyxiereal @Ugoyo @IdanHo @FireLion137)\n• Redesigned Windows installer built with WinUI 3, for x64 and ARM64 (@nyxiereal)\n• Faster playback start, lower battery use and whole-song caching on by default (@nyxiereal @toohiggh)\n• iOS gets casting, Device Connect, every widget and iPhone Duo layouts (@nyxiereal @hehbveh @bryan08tw)\n• Redesigned artist header, sleep timer and predictive back (@applxcake @nyxiereal @mayuur-naik)\nNew features\n• Downloaded and liked filters and new sort options in Library (@nyxiereal @mostafaalagamy)\n• Sonosphere and teal.fm scrobbling (@nyxiereal)\n• Opt-in API and MCP server to control Metrolist from other apps (@noelpatata)\n• AI song detection also uses YouTube Music's AI-generated label (@nyxiereal)\n• Neural app icons and an icon picker (@mostafaalagamy @toohiggh)\n• Like button in place of Previous in Android media controls (@PrinceG16)\n• Crossfade switches songs as the next one fades in (@hehbveh)\n• Desktop Classic player layout and a resizable miniplayer with volume (@nyxiereal @7heMech @MolexAlex)\nFixes\n• Android audio no longer stalls, and plays in the background on Android 17 (@nyxiereal)\n• Cast, DLNA and Sonos playback work again (@nyxiereal @RubeldiRubelda)\n• More reliable downloads, lyrics sync and Discord Rich Presence (@nyxiereal @sahuadarsh0…"
   },
   {
    "id": "radiodroid",
@@ -45,12 +45,12 @@
   {
    "id": "smarttube",
    "repo": "yuliskov/SmartTube",
-   "version": "32.97s",
-   "url": "https://github.com/yuliskov/SmartTube/releases/download/32.97s/SmartTube_stable_32.97_armeabi-v7a.apk",
-   "size": 25680390,
-   "asset": "SmartTube_stable_32.97_armeabi-v7a.apk",
-   "published_at": "2026-12-14T14:47:08Z",
-   "notes": "• Improved video start-up time\n• Playback error fixes\n• Misc fixes\n\nThanks:\n• @edgan: developer of Electric Eel\n• @pixkk\n\nDownloader code: 28544 |  F-Droid | Translation\n\n🛡️ VirusTotal Analysis"
+   "version": "32.99s",
+   "url": "https://github.com/yuliskov/SmartTube/releases/download/32.99s/SmartTube_stable_32.99_armeabi-v7a.apk",
+   "size": 25681348,
+   "asset": "SmartTube_stable_32.99_armeabi-v7a.apk",
+   "published_at": "2026-12-18T10:20:27Z",
+   "notes": "• Casting: fix pairing code generation\n• Misc fixes\n\nDownloader code: 28544 |  F-Droid | Translation\n\n🛡️ VirusTotal Analysis"
   },
   {
    "id": "jellyfin",
@@ -99,11 +99,11 @@
   {
    "id": "tailscale",
    "repo": "tailscale/tailscale-android",
-   "version": "1.106.5-t051131ddb-ga2299de8f",
-   "url": "https://github.com/tailscale/tailscale-android/releases/download/1.106.5-t051131ddb-ga2299de8f/tailscale-android-universal-1.106.5.apk",
-   "size": 107952721,
-   "asset": "tailscale-android-universal-1.106.5.apk",
-   "published_at": "2026-12-14T15:36:15Z",
+   "version": "1.106.7-t6e0a772fa-gcadacfb78",
+   "url": "https://github.com/tailscale/tailscale-android/releases/download/1.106.7-t6e0a772fa-gcadacfb78/tailscale-android-universal-1.106.7.apk",
+   "size": 107919953,
+   "asset": "tailscale-android-universal-1.106.7.apk",
+   "published_at": "2026-12-17T14:47:04Z",
    "notes": "Please refer to the changelog available at https://tailscale.com/changelog"
   }
  ]
