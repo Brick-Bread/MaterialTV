@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-18T10:37:55Z",
+ "generated": "2026-12-19T10:08:00Z",
  "apps": [
   {
    "id": "spotube",
@@ -15,12 +15,12 @@
   {
    "id": "simpmusic",
    "repo": "maxrave-dev/SimpMusic",
-   "version": "v2.8.0",
-   "url": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.8.0/SimpMusic-foss-armeabi-v7a-release.apk",
-   "size": 29711964,
+   "version": "v2.9.0",
+   "url": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.9.0/SimpMusic-foss-armeabi-v7a-release.apk",
+   "size": 30015068,
    "asset": "SimpMusic-foss-armeabi-v7a-release.apk",
-   "published_at": "2026-12-12T10:26:05Z",
-   "notes": "Full changelogs here: https://www.simpmusic.org/blogs/new-update-simpmusic-v280\nRead user-guide: https://www.simpmusic.org/docs\nNew\n• SimpMusic on iPhone: the first iOS app, for iOS 16 and newer. Download SimpMusic-*-unsigned.ipa below, then sign and install it with an IPA signer such as Feather or ESign, using your own certificate. It plays with crossfade and AutoMix, casts to Google Cast devices, syncs your library and sign-ins with the Android and Desktop apps, and keeps its backups in a SimpMusic folder in the Files app. (#2939, #2901, #3042)\n• ListenBrainz: scrobble what you play to your ListenBrainz profile, in every build. Paste the user token from listenbrainz.org/settings into Settings → ListenBrainz. (#2129)\n• Android Auto voice requests: asking the car's assistant to play a song or a playlist now works. It plays your playlist with that name (Favorites, Downloaded or a local playlist), otherwise the song's radio. (#1509, #1347)\n• Import playlists from Spotify and Apple Music: turn a Spotify or Apple Music link into a file with the playlist converter, then use Import playlists in Settings. SimpMusic finds each song on YouTube Music and tells you how many it could not find.\n• Free lyrics translation: pick Kilo in Settings → AI to translate lyrics with no API key.\n• Listening calendar and milestones: Analytics shows your year as a calendar shaded by how much you listened each day, and the milestones you passed for minutes, songs and artists.\n• Skip AI-generated…"
+   "published_at": "2026-12-19T06:24:45Z",
+   "notes": "Full changelogs here: https://www.simpmusic.org/blogs/new-update-simpmusic-v290\nRead the user guide: https://www.simpmusic.org/docs\nNew\n• Lyrics sources in your order: Reorder your providers in Settings → Lyrics → Lyrics sources. Prefer word by word lets a word-timed version from further down the list take priority. Open Find other lyrics in the song menu to choose a version and keep it for that song. (#2957, #2691, #3088)\n• More lyrics sources: KuGou and NetEase bring word-by-word lyrics, and lrc.red is now available too. Romanization adds Bengali, Gujarati, Tamil, Telugu, Kannada, Malayalam, Greek and Georgian. (#3087, #3089)\n• Block songs and artists: Keep them out of Home, radio and Endless queue from the song menu. You can also skip songs you've disliked on YouTube when they come up in the queue. Songs you pick yourself still play. (#2915, #3093)\n• Equalizer presets per output: Save your own presets and set a separate curve for your headphones, speakers or Bluetooth devices. Playback settings also add chorus, flanger, distortion, headphone crossfeed, night mode, mono and left/right balance. (#2885, #3100)\n• Secure DNS and Media quality: Choose a Secure DNS provider or enter your own. On phones, set separate audio and video quality for Wi-Fi, mobile data and downloads, and opt for smaller artwork on mobile data. (#3101, #3035, #2757)\n• More control over downloads: Turn on Downloaded music only to play songs you've already saved. Downloaded playlists can pick up new…"
   },
   {
    "id": "metrolist",
