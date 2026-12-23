@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-19T10:08:00Z",
+ "generated": "2026-12-23T11:35:51Z",
  "apps": [
   {
    "id": "spotube",
@@ -55,12 +55,12 @@
   {
    "id": "jellyfin",
    "repo": "jellyfin/jellyfin-androidtv",
-   "version": "v0.20.2",
-   "url": "https://github.com/jellyfin/jellyfin-androidtv/releases/download/v0.20.2/jellyfin-androidtv-v0.20.2-release.apk",
-   "size": 29957352,
-   "asset": "jellyfin-androidtv-v0.20.2-release.apk",
-   "published_at": "2026-12-07T16:17:05Z",
-   "notes": "If you appreciate my work, you can show your support with a donation through Buy Me a Coffee or GitHub sponsors. Your support helps me continue improving and growing the app. Thank you!\n💥 Crash fixes\n• Fix IndexOutOfBoundsException in StreamInfo\\.getSubtitleDeliveryMethod #6019, by @AnthonySchneider2000\n• Request item fields for remote PlayNow #6024, by @loafecho\n• Fix crash when playing remotely with a remembered audio language #6025, by @digitalhurricane\\-io\n• Fix remote play during playback closing the new player and crashing #6026, by @digitalhurricane\\-io\n• Fix various Live TV related crashes #6052, by @nielsvanvelzen\n• Fix playback not always stopped properly in PlaybackController #6053, by @nielsvanvelzen\n🔧 Bugfixes\n• Forward media keys from the in\\-app screensaver to the activity #5986, by @HaraldNordgren\n🏗️ Enhancements\n• Prefer hardware decoder limits when calculating device profile resolution #5956, by @shark300\n• Use blue accent for checkbox and radio checkmarks #5996, by @chesh\\-ire\n• Match fractional video frame rates to compatible display modes #6022, by @TimoYoung\n• Disable fMP4 by default #6037, by @nielsvanvelzen\n• Fully animate Checkbox and RadioButton composables #6042, by @nielsvanvelzen\n• Add support for Just Player #6047, by @acer\\-xhy\nContributors\n• @nielsvanvelzen\n• @digitalhurricane\\-io\n• @shark300\n• @HaraldNordgren\n• @chesh\\-ire\n• @AnthonySchneider2000\n• @TimoYoung\n• @loafecho\n• @acer\\-xhy"
+   "version": "v0.20.3",
+   "url": "https://github.com/jellyfin/jellyfin-androidtv/releases/download/v0.20.3/jellyfin-androidtv-v0.20.3-release.apk",
+   "size": 29957351,
+   "asset": "jellyfin-androidtv-v0.20.3-release.apk",
+   "published_at": "2026-12-22T13:46:09Z",
+   "notes": "If you appreciate my work, you can show your support with a donation through Buy Me a Coffee or GitHub sponsors. Your support helps me continue improving and growing the app. Thank you!\n💥 Crash fixes\n• Unbind grid view when closing BrowseGridFragment #6098, by @nielsvanvelzen\n🔧 Bugfixes\n• Fix FullDetailsFragment stale versions menu #6083, by @nielsvanvelzen\n• Fix in\\-app screensaver not starting after switching users #6090, by @thomasmillercf\n• Stop screensaver from polling in the background #6100, by @dihmandrake\n🏗️ Enhancements\n• Keep Dolby Vision when the server remuxes the video #6062, by @NotTimm\n• Use asynchronous library preference loading in BrowseGridFragment #6077, by @nielsvanvelzen\n📈 Dependency updates\n• androidx\\.media3 → v1\\.11\\.2 (#6112)\nContributors\n• @nielsvanvelzen\n• @NotTimm\n• @thomasmillercf\n• @dihmandrake"
   },
   {
    "id": "kodi",
