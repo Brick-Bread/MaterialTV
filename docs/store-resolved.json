@@ -1,16 +1,16 @@
 {
  "version": 1,
- "generated": "2026-12-23T11:35:51Z",
+ "generated": "2026-12-26T11:03:09Z",
  "apps": [
   {
    "id": "spotube",
    "repo": "KRTirtho/spotube",
-   "version": "v6.2.0",
-   "url": "https://github.com/team-spotube/spotube/releases/download/v6.2.0/Spotube-android-all-arch.apk",
-   "size": 94834905,
+   "version": "v6.3.0",
+   "url": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-android-all-arch.apk",
+   "size": 98132986,
    "asset": "Spotube-android-all-arch.apk",
-   "published_at": "2026-12-08T03:28:41Z",
-   "notes": "Spotube 6.2.0 is out 🎧\nHighlights\n\n🎚 Crossfade: blend tracks into each other (2–12 s). Off by default, under Settings › Playback.\n⚡ Smart transitions: skips silence between tracks, follows a track's own fade-out and plays albums without gaps. On by default.\n🔊 Loudness normalization: Quiet, Normal or Loud, so tracks play at a similar volume. Off by default.\n🎛 10-band equalizer with presets, the same on every platform\n🔈 Audio output picker: choose where the sound goes, with a separate EQ curve per output\n📤 Playlist import/export: M3U8, JSPF and CSV\n🔌 Plugins: a guided first-run tutorial, plus a WebSocket API for plugin developers\nFeatures\n• Context menus, queue actions, alternative track search, scroll/sheet/download fixes\n• playlist: Single & bulk playlist import/export (M3U8, JSPF, CSV) (#3288)\n• player: 10-band equalizer on all platforms (#3289)\n• player: Crossfade between tracks on all platforms (#3291)\n• player: Smart transitions, loudness normalization and audio output switching (#3295)\n• github: Add support for fetching custom social preview images from GitHub repositories\n• audio: Add support for accessing current audio route in iOS\n• welcome: Add Appearance tab to onboarding\n• plugin: Add first-run guided plugin tutorial and unify install dialog\n• plugin: Add WebSocketAPI and Spotr WebSocket client (#3300)\n• normalization: Enhance loudness normalization with smooth gain ramping and improved fallback logic\n• flatpak: Update release asset fetching to use GitHub API…"
+   "published_at": "2026-12-25T16:44:32Z",
+   "notes": "Features\n• plugin: Add WebView-based plugin configuration API and UI\n• lyrics: Animated word-synced lyrics view and syllable timing in the plugin API\n• player: Show animated lyrics in the expanded-player preview card\n• playback: Add match scoring guardrails, cross-script parallel ISRC & album-art dHash tiebreaker\n• ios: Implement CoreGraphics album-art dHash decoder for platform parity\n• playback: Lazy AddToQueue/PlayNext chaining and remote-control scroll paging\n• desktop: Replace vlcj with Rust audio engine\n• desktop: Replace vlcj with Rust audio engine\n• Cross-platform network connectivity monitor and automatic playback recovery (#3350)\n• Cache DASH and HLS tracks while they play\n• Play and measure MPEG-TS on desktop\n• Have the next DASH or HLS track cached and measured before it plays\n• Add local logs, crash reports and GitHub issue reporting\nBug Fixes\n• ios: Replace JVM-only MutableMap.putIfAbsent in RealNewPipeAudioAPI\n• plugin: Harden plugin id derivation, update identity checks, and HTTP logging\n• desktop: Pin Rust 1.99.1, fix light titlebar controls, and bundle VLC equalizer plugin\n• desktop: Reduce GPU memory from Skiko cache and coverflow layers\n• desktop: Scale GPU cache limit with display size\n• desktop: Make first play reliable and use native PulseAudio output on Linux\n• desktop: Address rust audio engine review findings\n• desktop: Stop idle memory growth from audio polling\n• desktop: Address audio engine source and retry review findings\n• desktop: Use…"
   },
   {
    "id": "simpmusic",
@@ -25,12 +25,12 @@
   {
    "id": "metrolist",
    "repo": "mostafaalagamy/Metrolist",
-   "version": "v14.2.0",
-   "url": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.2.0/Metrolist.apk",
-   "size": 18480785,
+   "version": "v14.2.1",
+   "url": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.2.1/Metrolist.apk",
+   "size": 17405267,
    "asset": "Metrolist.apk",
-   "published_at": "2026-12-18T02:03:20Z",
-   "notes": "Android Auto, rebuilt\nSearch, a queue and openable pinned playlists in the car. Playback also starts faster and uses less battery.\nHighlights\n• Android Auto search, queue and new car screens (@nyxiereal @Ugoyo @IdanHo @FireLion137)\n• Redesigned Windows installer built with WinUI 3, for x64 and ARM64 (@nyxiereal)\n• Faster playback start, lower battery use and whole-song caching on by default (@nyxiereal @toohiggh)\n• iOS gets casting, Device Connect, every widget and iPhone Duo layouts (@nyxiereal @hehbveh @bryan08tw)\n• Redesigned artist header, sleep timer and predictive back (@applxcake @nyxiereal @mayuur-naik)\nNew features\n• Downloaded and liked filters and new sort options in Library (@nyxiereal @mostafaalagamy)\n• Sonosphere and teal.fm scrobbling (@nyxiereal)\n• Opt-in API and MCP server to control Metrolist from other apps (@noelpatata)\n• AI song detection also uses YouTube Music's AI-generated label (@nyxiereal)\n• Neural app icons and an icon picker (@mostafaalagamy @toohiggh)\n• Like button in place of Previous in Android media controls (@PrinceG16)\n• Crossfade switches songs as the next one fades in (@hehbveh)\n• Desktop Classic player layout and a resizable miniplayer with volume (@nyxiereal @7heMech @MolexAlex)\nFixes\n• Android audio no longer stalls, and plays in the background on Android 17 (@nyxiereal)\n• Cast, DLNA and Sonos playback work again (@nyxiereal @RubeldiRubelda)\n• More reliable downloads, lyrics sync and Discord Rich Presence (@nyxiereal @sahuadarsh0…"
+   "published_at": "2026-12-26T02:40:36Z",
+   "notes": "Winter SMP and Mix\nThe Metrolist Winter SMP launches on December 26 around 12:00 UTC. Join on Discord.\n\nThis update also adds Mix (beta), which beat-matches and blends a playlist's songs. Turn it on from the playlist header.\nHighlights\n• Mix, with a transition editor and live preview, on Android 8+ and Linux (@adrielGGmotion @maximillions-dev @nyxiereal)\n• Songs start faster for signed-out listeners and free accounts on Android and desktop (@nyxiereal)\n• Smoother app, and lower CPU, GPU and memory use on desktop (@nyxiereal @heladeradr)\n• Better remote control navigation on Android TV and Fire TV (@nyxiereal @franz-rosenzweig)\n• New desktop full screen player with the cover beside larger controls (@nyxiereal)\nNew features\n• Open Spotify and Apple Music links from search (@nyxiereal)\n• Pick your Home sections and reorder Speed Dial pins (@nyxiereal)\n• Save podcasts without an account (@nyxiereal)\n• AI lyrics translation without an account or key (@nyxiereal)\n• Song info while swiping the player artwork (@Oops6650)\n• Keep the screen on during desktop playback (@nyxiereal @4LPH7)\n• Christmas and Palestine app icons (@mostafaalagamy)\nFixes\n• Playback recovers after network and stream failures (@nyxiereal)\n• Playlist imports finish and match the right song versions (@nyxiereal @angrycat67)\n• YouTube Music playlist and library changes sync reliably (@nyxiereal @CrackedOnTiti @Klavaro66)\n• More reliable Sonos, DLNA and Windows media keys (@nyxiereal)\n\nNew contributors: @Nanboom233…"
   },
   {
    "id": "radiodroid",
