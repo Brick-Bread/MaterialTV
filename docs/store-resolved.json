@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-26T11:03:09Z",
+ "generated": "2026-12-30T11:58:15Z",
  "apps": [
   {
    "id": "spotube",
@@ -45,12 +45,12 @@
   {
    "id": "smarttube",
    "repo": "yuliskov/SmartTube",
-   "version": "32.99s",
-   "url": "https://github.com/yuliskov/SmartTube/releases/download/32.99s/SmartTube_stable_32.99_armeabi-v7a.apk",
-   "size": 25681348,
-   "asset": "SmartTube_stable_32.99_armeabi-v7a.apk",
-   "published_at": "2026-12-18T10:20:27Z",
-   "notes": "• Casting: fix pairing code generation\n• Misc fixes\n\nDownloader code: 28544 |  F-Droid | Translation\n\n🛡️ VirusTotal Analysis"
+   "version": "33.07s",
+   "url": "https://github.com/yuliskov/SmartTube/releases/download/33.07s/SmartTube_stable_33.07_armeabi-v7a.apk",
+   "size": 25726081,
+   "asset": "SmartTube_stable_33.07_armeabi-v7a.apk",
+   "published_at": "2026-12-29T17:15:40Z",
+   "notes": "• NOTE: Updated the Not Interested menu based on user feedback. A short press now immediately marks the video as not interested, while a long press opens the reasons submenu.\n• Casting fixes\n• Performance improvements\n\nCredits to:\n• @edgan: developer of Electric Eel\n• @pixkk\n\nDownloader code: 28544 |  F-Droid | Translation\n\n🛡️ VirusTotal Analysis"
   },
   {
    "id": "jellyfin",
