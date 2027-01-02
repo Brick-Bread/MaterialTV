@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-30T11:58:15Z",
+ "generated": "2027-01-02T11:35:16Z",
  "apps": [
   {
    "id": "spotube",
@@ -35,12 +35,12 @@
   {
    "id": "radiodroid",
    "repo": "segler-alex/RadioDroid",
-   "version": "0.86",
-   "url": "https://github.com/segler-alex/RadioDroid/releases/download/0.86/RadioDroid-free-release-0.86-bafa5f3.apk",
-   "size": 10399084,
-   "asset": "RadioDroid-free-release-0.86-bafa5f3.apk",
-   "published_at": "2023-09-28T20:29:41Z",
-   "notes": "[0.86] - 2023-09-28\nAdded\n• Auto stop support for auto start-play\nChanged\n• Enabled android tv again\n• Distribute package as AAB on play store from now on\n• Sorting of entries from loaded files is now the same as the file"
+   "version": "0.88",
+   "url": "https://github.com/segler-alex/RadioDroid/releases/download/0.88/RadioDroid-free-release-0.88.apk",
+   "size": 12820389,
+   "asset": "RadioDroid-free-release-0.88.apk",
+   "published_at": "2027-01-01T15:06:25Z",
+   "notes": "[0.88] - 2026-12-31\nAdded\n• Favourites on the servers (settings, \"Favourites on the servers\"). The favourites can be kept on the Radio Browser servers as a private list, so that they survive a new phone and can be shared with other devices and with the website www.radio-browser.info. The list is encrypted on the phone, the servers can not read it. Once switched on, the app syncs when it is opened and a minute after the favourites were changed. If two devices have changed the list, the app asks which favourites shall stay, nothing is mixed. A second device takes over the list with its link. The link is the secret of the list: who has it can read and change the list. It can be switched off for one phone, or the list can be ended for all devices. It is off until it is switched on.\nChanged\n• The app targets Android 17 (API level 37, before 13). A current phone does not warn at the install anymore that the app was built for an older version of Android. The oldest supported version is still Android 4.1.\n• On Android 17 and newer the app asks for the access to the local network when MPD is switched on. Without it Android does not let the app reach an MPD server.\n• The build uses Gradle 8.14 and the Android Gradle plugin 8.13 and runs with Java 17 and 21. Before it needed Java 11, which the build server of F-Droid does not have anymore. Nothing changes in the app: the same Android versions are supported."
   },
   {
    "id": "smarttube",
